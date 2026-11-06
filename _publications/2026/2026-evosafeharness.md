@@ -8,15 +8,18 @@ authors:
   - Nanxi Li
   - Yingzi Ma
   - Yulong Cao
-  - Edward Suh
+  - Chong Xiang
+  - G. Edward Suh
   - Bo Li
+  - Yejin Choi
   - Dawn Song
   - Chaowei Xiao
 abstract: >-
-  EvoSafeHarness automatically evolves model- and domain-specific safety harnesses by jointly searching natural-language policies and executable code logic against a frozen model's failure traces.
+  EvoSafeHarness automatically evolves model- and domain-specific safety harnesses by jointly searching natural-language policies and executable code logic against a frozen model's failure traces. It is now integrated into Hermit and can be tried there.
 links:
   Paper: https://arxiv.org/abs/2609.05903
   PDF: "/files/papers/evosafeharness.pdf"
   Code: https://github.com/SaFo-Lab/EvoSafeHarness
   Project: https://andylinx.github.io/EvoSafeHarness/
+  Hermit: https://github.com/Infini-AI-Lab/hermit
 ---
