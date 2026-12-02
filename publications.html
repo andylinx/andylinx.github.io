@@ -7,7 +7,7 @@ permalink: /publications/
 
 <div class="mb-3">
     <h1 class="mb-1">Publications</h1>
-    <p class="text-muted mb-0">Research on multimodal learning, AI safety, and model security.</p>
+    <p class="text-muted mb-0">Research on AI safety and agent security.</p>
 </div>
 
 {% assign pubs_by_year = site.publications | sort: "date" | reverse | group_by_exp: "item", "item.date | date: '%Y'" %}
