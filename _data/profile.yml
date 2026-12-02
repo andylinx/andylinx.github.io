@@ -50,9 +50,14 @@ awards:
 
 academic_service:
   - name: "Reviewer"
-    date: "ICLR 2026 · NeurIPS 2026"
+    date: "ICLR 2026 · NeurIPS 2026 · ICLR 2027"
 
 open_source_projects:
+  - name: "Hermit"
+    description: "A framework for continual learning and recursive self-improvement through harness adapter evolution. It trains, evaluates, and deploys external adapters that help agents improve on new tasks while keeping the underlying model and harness unchanged."
+    role: "Responsible for the security domain."
+    links:
+      GitHub: "https://github.com/Infini-AI-Lab/hermit"
   - name: "DynAuditClaw"
     description: "A dynamic auditing framework for OpenClaw that continuously probes agent behavior, surfaces security risks, and helps developers evaluate agent workflows in realistic environments."
     links:
